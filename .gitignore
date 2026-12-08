@@ -1,0 +1,14 @@
+.env
+.env.*
+.ssh/
+keys/
+secrets/
+.local/
+*.pem
+*.key
+*.ppk
+*.pub
+id_*
+*_rsa
+*_ed25519
+*.log
